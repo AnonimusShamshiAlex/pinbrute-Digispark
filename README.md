@@ -7,7 +7,7 @@
 [![Language: C++](https://img.shields.io/badge/Language-C++-f34b7d)](https://isocpp.org/)
 
 Автоматический перебор PIN-кода на Android-устройствах с помощью Digispark (ATtiny85). Подключается через OTG, эмулирует USB-клавиатуру и последовательно вводит все комбинации.
-
+«Нужен переходник USB Type-C / Micro-USB» USB Type-C to Micro-USB adapter
 ---
 
 ## 🚀 Возможности
