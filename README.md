@@ -1,4 +1,5 @@
-![Image description](video.gif)
+![Описание](video.gif)
+
 
 # 🔓 Digispark PIN Bruteforce Tool
 
